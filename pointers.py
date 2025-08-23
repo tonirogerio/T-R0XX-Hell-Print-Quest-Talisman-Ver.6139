@@ -164,14 +164,6 @@ class Pointers:
         # OPÇÃO 1: Se QUEUE_POINTER aponta para uma string diretamente
         q = self.read_string_direct(self.QUEUE_POINTER, max_length=50)
         return q
-        
-        # OPÇÃO 2: Se QUEUE_POINTER é um ponteiro para uma string
-        # q = self.read_string_from_pointer(self.QUEUE_POINTER, offset=0, max_length=50)
-        # return q
-        
-        # OPÇÃO 3: Se você quer converter o valor int para string
-        # q = self.read_value(self.QUEUE_POINTER, data_type="int")
-        # return str(q) if q is not None else ""
 
     def check_login(self):
         error = self.read_value(self.LOGIN_ERROR_POINTER, data_type="int")
@@ -185,4 +177,5 @@ class Pointers:
     def get_y(self):
         y = self.read_value(self.Y_POINTER, data_type="float") / 20
         return y > 0 and math.floor(y) or math.ceil(y)
+
 
