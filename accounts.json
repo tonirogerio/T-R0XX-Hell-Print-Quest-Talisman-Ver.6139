@@ -1,0 +1,22 @@
+{
+    "accounts": [
+        {
+            "login": "logintest1",
+            "password": "0000000000",
+            "position": "Center",
+            "server": "Giant Sky Medal"
+        },
+        {
+            "login": "logintest2",
+            "password": "0000000000",
+            "position": "Center",
+            "server": "Giant Sky Medal"
+        },
+        {
+            "login": "logintest3",
+            "password": "0000000000",
+            "position": "Center",
+            "server": "Giant Sky Medal"
+        }
+    ]
+}
