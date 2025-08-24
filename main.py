@@ -1113,7 +1113,7 @@ class ContinuousProcessor(QThread):
                 # Atualiza status
                 active_count = len(self.active_pids)
                 remaining = len(self.account_queue)
-                self.status_updated.emit(f"Ativos: {active_count}, Restantes: {remaining}")
+                self.status_updated.emit(f"Active: {active_count}, Remaining: {remaining}")
 
                 time.sleep(1)  # Intervalo entre verificações
 
@@ -1200,3 +1200,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
